@@ -1,0 +1,8 @@
+{
+  "domain": "templated_web_kiosk",
+  "name": "Templated Web Kiosk",
+  "codeowners": ["@schlomo"],
+  "config_flow": false,
+  "documentation": "https://www.home-assistant.io/integrations/templated_web_kiosk",
+  "integration_type": "service"
+}
